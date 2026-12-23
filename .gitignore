@@ -1,0 +1,13 @@
+# Python & local envs
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw FAERS data & archive scripts
+data/
+scripts/archive/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
