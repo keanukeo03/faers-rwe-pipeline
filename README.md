@@ -9,3 +9,5 @@ Reports are spontaneous and unverified, may contain duplicates or missing fields
 
 ## Overview
 This repository organizes an end-to-end real-world evidence workflow that ingests raw quarterly FAERS extracts, standardizes them into layered analytical tables, trains baseline outcome-modeling pipelines tracked in MLflow, and runs sensitivity checks to test how outcome-reporting completeness affects model discrimination and calibration.
+
+See `figures/` for the MLflow run comparison and calibration outputs, and `notebooks/03_ml_model_flow.ipynb` for the modeling code.
